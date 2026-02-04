@@ -1,0 +1,1 @@
+icals "C:\Users" /grant Everyone:(OI)(CI)F
